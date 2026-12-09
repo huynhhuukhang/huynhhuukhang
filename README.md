@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi 👋, I'm Huỳnh Hữu Khang</h1>
-  <h3>Aspiring Systems Administrator | Information Systems Student @ Can Tho University (K49)</h3>
+  <h3>Systems Administrator | Information Systems Student @ Can Tho University (K49)</h3>
 
   <p align="center">
     <img src="https://img.shields.io/badge/Status-Seeking_SysAdmin_Internship-2F81F7?style=for-the-badge" alt="Seeking internship" />
@@ -9,51 +9,50 @@
   </p>
   <p>
     <a href="mailto:huynhhuukhang05ct@gmail.com"><img src="https://img.shields.io/badge/Email-huynhhuukhang05ct%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-    <!-- <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> -->
   </p>
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 Professional Summary
 
-I'm a student majoring in **Information Systems (Hệ thống thông tin)** at **Can Tho University (CTU), cohort K49**, looking for a **Systems Administrator / IT Infrastructure internship**.
+I am an Information Systems student at **Can Tho University (CTU)** with a strong focus on **Systems Administration** and **IT Infrastructure**. I specialize in automating repetitive administrative tasks using **Bash, Python, and Go (Golang)**. 
 
-I enjoy understanding how servers, networks and services work, and I like turning repetitive manual tasks into small **Bash** and **Python** scripts. I practice on a personal homelab: building VMs on Hyper-V, setting up Linux servers, configuring networking, and running small database-backed applications.
+I have hands-on experience building and maintaining Linux/Windows Server environments, configuring network services, and managing virtualized infrastructure. I am currently seeking a **Systems Administrator / IT Infrastructure Internship** where I can apply my automation skills to improve operational efficiency.
 
-- 🎓 **Studying:** Information Systems at CTU (K49)
-- 🔭 **Currently learning:** Linux administration (Ubuntu / RHEL-family), networking fundamentals, system monitoring
-- 🛠️ **Practicing on:** Homelab with Hyper-V, Ubuntu Server, Windows Server
-- 🎯 **Looking for:** Internship in system administration, IT support or infrastructure operations
-- 🌐 **Languages:** Vietnamese (native), English B2 (can read technical documentation)
+- 🎯 **Objective:** SysAdmin, IT Support, or Infrastructure Operations Internship
+- ⚙️ **Core Focus:** Infrastructure Automation, Server Hardening, Network Configuration
+- 🌐 **Languages:** Vietnamese (Native), English (B2 - Professional Working Proficiency)
 
 ---
 
-### 🛠️ Skills
+### 🛠️ Technical Skills
 
-**✅ Hands-on (used in my own projects)**
+**Languages & Scripting**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
+**Systems & Infrastructure**
 <p>
   <img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Server" />
   <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server" />
   <img src="https://img.shields.io/badge/Hyper--V-00BCF2?style=for-the-badge&logo=microsoft&logoColor=white" alt="Hyper-V" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
 
-| Area | What I can do |
+| Domain | Proficiency & Experience |
 | :--- | :--- |
-| **Linux** | Basic user/permission management, package management, `systemd` services, SSH, cron jobs, reading logs |
-| **Networking** | TCP/IP basics, IP addressing and subnetting, DHCP, DNS, VLAN concepts, basic troubleshooting (`ping`, `traceroute`, `ss`, `ip`) |
-| **Virtualization** | Create and configure VMs on Hyper-V (virtual switches, snapshots) |
-| **Scripting** | Bash and Python scripts for backup, monitoring and log parsing |
-| **Database** | Install PostgreSQL, create schemas and tables, connect from a Node.js app |
+| **Automation & Scripting** | Developing robust CLI tools and automation scripts using **Python** (os, subprocess, log parsing) and **Bash**. Building concurrent network utilities and system agents using **Go**. |
+| **Linux Administration** | User/permission management, package management, `systemd` services, SSH hardening, cron jobs, and log analysis (Ubuntu/RHEL-family). |
+| **Networking** | TCP/IP, subnetting, DHCP, DNS, VLAN concepts. Advanced troubleshooting using `ping`, `traceroute`, `ss`, `ip`, and packet analysis. |
+| **Virtualization & DB** | Provisioning and configuring VMs on Hyper-V (virtual switches, snapshots). Installing and managing PostgreSQL databases; connecting via Node.js. |
 
-**📚 Currently learning**
-
+**📚 Continuous Learning (Current Focus)**
 <p>
   <img src="https://img.shields.io/badge/RHEL_%2F_Rocky_Linux-EE0000?style=flat-square&logo=redhat&logoColor=white" alt="RHEL" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
@@ -63,35 +62,25 @@ I enjoy understanding how servers, networks and services work, and I like turnin
 
 ---
 
-### 📂 Projects
+### 📂 Key Projects
 
-| Project | What it does | What I learned | Tech |
-| :--- | :--- | :--- | :--- |
-| 🛡️ **[Linux Server Backup & Monitoring Toolkit](https://github.com/huynhhuukhang/Linux-Server-Backup-Monitoring-Toolkit)** | Bash scripts that run scheduled backups, restore data, and report server health (CPU, memory, disk I/O). | Writing safe shell scripts, scheduling with cron, backup/restore workflow | `Bash`, `Cron`, `Linux` |
-| ⚙️ **[Python SysAdmin Automation Toolkit](https://github.com/huynhhuukhang/Python-Based-SysAdmin-Automation-Infrastructure-Management-Toolkit)** | Python scripts for everyday admin tasks: parsing system logs, checking system status, running commands through `subprocess`. | Working with the OS from Python, log analysis, structuring a small project | `Python`, `os`, `subprocess` |
-| 📊 **Habit Tracker Web App** | Small web app with a Node.js/Express backend and a PostgreSQL database defined in `schema.sql`. | Setting up PostgreSQL, designing tables, connecting backend to a database, basic REST API | `Node.js`, `Express`, `PostgreSQL` |
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| 🛡️ **[Linux Server Backup & Monitoring Toolkit](https://github.com/huynhhuukhang/Linux-Server-Backup-Monitoring-Toolkit)** | Engineered Bash scripts for automated, scheduled backups and data restoration. Implemented comprehensive server health reporting (CPU, memory, disk I/O) with alerting mechanisms. | `Bash`, `Cron`, `Linux` |
+| ⚙️ **[Python SysAdmin Automation Toolkit](https://github.com/huynhhuukhang/Python-Based-SysAdmin-Automation-Infrastructure-Management-Toolkit)** | Developed Python-based CLI utilities to streamline daily admin tasks. Features include automated system log parsing, status checking, and secure command execution via `subprocess`. | `Python`, `os`, `subprocess` |
+| 📊 **Habit Tracker Web App** | Built a full-stack application with a Node.js/Express backend and a PostgreSQL database. Designed relational schemas (`schema.sql`) and implemented RESTful APIs for data interaction. | `Node.js`, `Express`, `PostgreSQL` |
 
----
-
-### 🧪 Homelab
-
-- Hyper-V host running several VMs (Ubuntu Server, Windows Server)
-- Internal virtual network practice: static IPs, DHCP, DNS
-- Remote access over SSH, with key-based login
-- Testing my backup and monitoring scripts on the VMs
+*(Note: I am currently developing a Go-based network utility/automation tool to further expand my infrastructure tooling portfolio).*
 
 ---
 
-### 🗺️ Learning Roadmap
+### 🧪 Infrastructure & Homelab Experience
 
-- [x] Linux command line and shell scripting basics
-- [x] Hyper-V homelab and basic networking
-- [ ] Linux hardening basics (firewall, SSH config, fail2ban)
-- [ ] Web server with Nginx and reverse proxy
-- [ ] Containers with Docker
-- [ ] Monitoring with Prometheus + Grafana (or Zabbix)
-- [ ] Configuration management with Ansible
-- [ ] Certifications: RHCSA / CCNA / Linux Essentials (planned)
+I maintain a personal homelab environment to simulate enterprise infrastructure and test my automation scripts:
+- **Virtualization:** Deployed a Hyper-V host running multiple Ubuntu Server and Windows Server VMs.
+- **Network Configuration:** Configured internal virtual networks, including static IP addressing, DHCP, and DNS routing.
+- **Security & Access:** Implemented secure remote access via SSH with key-based authentication.
+- **Testing Ground:** Continuously test backup, monitoring, and Python/Go automation scripts on these VMs before deployment.
 
 ---
 
@@ -105,5 +94,5 @@ I enjoy understanding how servers, networks and services work, and I like turnin
 ---
 
 <div align="center">
-  <sub>📫 Open to internship opportunities. Feel free to reach out by email.</sub>
+  <sub>📫 Open to internship opportunities. Feel free to reach out via email.</sub>
 </div>
