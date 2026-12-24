@@ -1,114 +1,135 @@
 
+<div align="center">
 
-\<div align="center">
+# 👋 Hi, I'm Huỳnh Hữu Khang
 
-# Hi 👋, I'm Huỳnh Hữu Khang
+### Embedded C/C++ Engineer Intern | Information Systems Student
 
-### Information Systems Student @ Can Tho University (K49) | Aspiring Embedded C/C++ Engineer
+Can Tho University · K49
 
-\<p> \<img src="[https://img.shields.io/badge/Status-Seeking_Embedded_Internship-2F81F7?style=for-the-badge](https://img.shields.io/badge/Status-Seeking_Embedded_Internship-2F81F7?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Focus-C\_%7C_C%2B%2B\_%7C_Microcontrollers-00599C?style=for-the-badge](https://img.shields.io/badge/Focus-C_%7C_C%2B%2B_%7C_Microcontrollers-00599C?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/English-B2-10B981?style=for-the-badge](https://img.shields.io/badge/English-B2-10B981?style=for-the-badge)" /> \</p>
+<br>
 
-\<p> \<a href="mailto\:huynhhuukhang05ct\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-huynhhuukhang05ct%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-huynhhuukhang05ct%40gmail.com-D14836?style=flat-square\&logo=gmail\&logoColor=white)" /> \</a> \</p>
+<img src="https://img.shields.io/badge/OPEN_TO-EMBEDDED_INTERNSHIP-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ENGLISH-B2-059669?style=for-the-badge" />
 
-\</div>
+<br><br>
+
+<a href="mailto:huynhhuukhang05ct@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/huynhhuukhang">
+  <img src="https://img.shields.io/badge/GitHub-View_Profile-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-### 👨‍💻 Professional Summary
+## 👨‍💻 About Me
 
-I am an Information Systems student at **Can Tho University (CTU)** with a strong interest in **Embedded Systems and Firmware Development**.
+I am an Information Systems student at **Can Tho University** with a growing passion for **Embedded Systems and Firmware Development**.
 
-I am currently strengthening my programming fundamentals in **C/C++**, focusing on memory management, pointers, data structures, and low-level programming concepts. I am also learning basic electronics and exploring microcontroller development through simulation and hands-on projects.
+My current focus is on building a strong foundation in C/C++, understanding memory management and data structures, and exploring low-level programming concepts. Alongside software development, I am studying basic electronics and microcontroller fundamentals.
 
-I am seeking an **Embedded C/C++ Internship** where I can apply my programming skills, develop firmware, and gain practical experience working with microcontrollers and embedded hardware.
+I am actively preparing for an **Embedded C/C++ Engineer Internship**, where I hope to apply my knowledge, learn from experienced engineers, and contribute to real-world embedded projects.
 
-- 🎯 **Objective:** Embedded Software / Firmware Engineer Intern
-- ⚙️ **Core Focus:** C/C++, Data Structures, Memory Management, Microcontroller Programming
+- 🎯 **Career Goal:** Embedded Software / Firmware Engineer
+- 💻 **Primary Languages:** C, C++
+- 🔧 **Technical Interests:** Microcontrollers, Firmware, Low-Level Programming
+- 🌱 **Currently Learning:** Embedded C, Data Structures, Digital Electronics
 - 🌐 **Languages:** Vietnamese (Native), English (B2)
 
 ---
 
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-**Programming Languages**
+### Programming
 
-\<p>
-\<img src="[https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-\</p>
+<p>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
-**C/C++ Fundamentals**
+### C/C++ Fundamentals
 
-- Variables, Data Types, Operators, Control Flow
-- Functions, Arrays, Strings, Structures
+- Variables, Data Types, Control Flow, Functions
+- Arrays, Strings, Structures
 - Pointers and Pointer Arithmetic
-- Dynamic Memory Allocation (`malloc`, `calloc`, `realloc`, `free`)
-- Basic Data Structures: Stack, Queue
-- Memory Management and Debugging
-
-**Embedded Systems – Learning**
-
-\<p>
-\<img src="[https://img.shields.io/badge/Embedded_C-00599C?style=flat-square&logo=c&logoColor=white](https://img.shields.io/badge/Embedded_C-00599C?style=flat-square\&logo=c\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=flat-square\&logo=arduino\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white](https://img.shields.io/badge/ESP32-E7352C?style=flat-square\&logo=espressif\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square\&logo=platformio\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Wokwi-Simulation-4B9CD3?style=flat-square](https://img.shields.io/badge/Wokwi-Simulation-4B9CD3?style=flat-square)" />
-\</p>
-
-- Basic electronics and digital logic
-- GPIO, UART, SPI, I2C concepts
+- Dynamic Memory Allocation
+- Memory Management
+- Data Structures: Stack, Queue, Circular Buffer
 - Bit Manipulation
-- Circular Buffer / Ring Buffer
-- Microcontroller programming fundamentals
+
+### Embedded Systems *(Currently Learning)*
+
+<p>
+<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+<img src="https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white" />
+<img src="https://img.shields.io/badge/Wokwi-4B9CD3?style=flat-square" />
+</p>
+
+- Basic Electronics & Digital Logic
+- GPIO and Microcontroller Fundamentals
+- UART, SPI, I2C Communication Concepts
+- Firmware Development Fundamentals
+- Embedded Programming Simulation
+
+### Tools & Environment
+
+<p>
+<img src="https://img.shields.io/badge/Linux- Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+<img src="https://img.shields.io/badge/GCC-Compiler-555555?style=flat-square&logo=gnu&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+</p>
 
 ---
 
-### 📚 Current Learning Focus
+## 📂 Projects
 
-- Reviewing C programming from fundamentals to advanced topics
-- Practicing data structures and algorithms in C
-- Learning memory management and pointer-based programming
-- Studying basic electronics and digital logic
-- Exploring Arduino / ESP32 development
-- Practicing embedded programming through simulation
+| Project | Description | Technologies |
+|:--|:--|:--|
+| **C Programming Practice** | Practicing C programming fundamentals, pointers, structures, and dynamic memory allocation. | C |
+| **Data Structures in C** | Implementing fundamental data structures, including Stack, Queue, and Circular Buffer. | C |
+| **Embedded Sensor Simulation** | Exploring sensor data processing and microcontroller programming in a simulated environment. | C/C++, Wokwi |
 
----
-
-### 📂 Projects
-
-| Project                        | Description                                                                                      | Tech Stack             |
-| ------------------------------ | ------------------------------------------------------------------------------------------------ | ---------------------- |
-| **C Programming Practice**     | Practicing C fundamentals, arrays, pointers, strings, structures, and dynamic memory allocation. | `C`                    |
-| **Data Structures in C**       | Implementing fundamental data structures such as Stack, Queue, and Circular Buffer.              | `C`, `Data Structures` |
-| **Embedded Sensor Simulation** | Exploring sensor data processing and microcontroller programming through simulation.             | `C/C++`, `Wokwi`       |
-
-*Projects are currently under development as part of my Embedded C/C++ learning journey.*
+> 🚧 These projects are part of my ongoing learning journey. More embedded projects will be added as I progress.
 
 ---
 
-### 🧪 Development Environment
+## 📚 Currently Learning
 
-\<p>
-\<img src="[https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge\&logo=ubuntu\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/GCC-555555?style=for-the-badge&logo=gnu&logoColor=white](https://img.shields.io/badge/GCC-555555?style=for-the-badge\&logo=gnu\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</p>
-
----
-
-### 📈 GitHub Stats
-
-\<p align="center">
-\<img src="[https://github-readme-stats.vercel.app/api?username=huynhhuukhang&show_icons=true&theme=transparent&hide_border=true&title_color=2F81F7&icon_color=2F81F7&text_color=777777](https://github-readme-stats.vercel.app/api?username=huynhhuukhang\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=2F81F7\&icon_color=2F81F7\&text_color=777777)" width="48%" />
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=huynhhuukhang&layout=compact&theme=transparent&hide_border=true&title_color=2F81F7&text_color=777777](https://github-readme-stats.vercel.app/api/top-langs/?username=huynhhuukhang\&layout=compact\&theme=transparent\&hide_border=true\&title_color=2F81F7\&text_color=777777)" width="48%" />
-\</p>
+- Advanced C programming and memory management
+- C++ fundamentals for embedded development
+- Data Structures & Algorithms
+- Bit Manipulation and Register-Level Concepts
+- Basic Electronics and Digital Logic
+- Arduino / ESP32 Firmware Development
+- UART, SPI, and I2C Communication
 
 ---
 
-\<div align="center">
-\<sub>📫 Open to Embedded C/C++ internship opportunities. Feel free to reach out via email.\</sub>
-\</div>
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=huynhhuukhang&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huynhhuukhang&layout=compact&hide_border=true&theme=transparent" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 📫 Let's Connect
+
+I'm open to Embedded C/C++ internship opportunities and technical collaboration.
+
+**Email:** huynhhuukhang05ct@gmail.com
+
+</div>
